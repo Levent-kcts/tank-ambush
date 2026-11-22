@@ -1,0 +1,22 @@
+# Studio yer dosyaları
+/*.rbxlx
+/*.rbxl
+
+# Roblox Studio kilit dosyaları
+/*.rbxlx.lock
+/*.rbxl.lock
+
+sourcemap.json
+
+# Selene'in Roblox API listesi (tools/typecheck.py yoksa kendisi üretir)
+roblox.yml
+
+*.blend1
+
+__pycache__/
+
+# Yapay zekadan gelen büyük ham simge JPG'leri (tools/icons/cutout.py bunlardan assets/icons/*.png üretir)
+assets/icons/new/*.jpg
+
+# ham video kayıtları (büyük)
+assets/store/video/raw*.mp4
